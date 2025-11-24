@@ -1,0 +1,112 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+  color: #000;
+}
+
+.header {
+  background: #fff;
+  color: #000;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.nav a {
+  margin: 0 15px;
+  color: #000;
+  text-decoration: none;
+}
+
+.login-btn {
+  background: #e0e0e0;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.titulo {
+  text-align: center;
+  padding: 40px 20px;
+  background: #fff;
+}
+
+.titulo h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.titulo .descricao {
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+.comprar-btn {
+  background: #350202;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.veiculos, .vendedores {
+  padding: 30px 20px;
+}
+
+.veiculos h2, .vendedores h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.categorias {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.card, .vendedor {
+  width: 200px;
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+.card img, .vendedor img {
+  width: 100%;
+  height: auto;
+  border-radius: 5px;
+}
+
+.card button {
+  margin-top: 10px;
+  background: #000;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.vendedores .descricao {
+  margin-bottom: 20px;
+  font-size: 15px;
+  text-align: center;
+}
+
+
+.card{
+    border: 1px solid rgb(65, 7, 5);
+}
